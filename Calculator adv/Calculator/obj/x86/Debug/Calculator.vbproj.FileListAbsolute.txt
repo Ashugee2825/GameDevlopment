@@ -1,0 +1,9 @@
+D:\Visual Basic\Calculator\Calculator\bin\Debug\Calculator.exe
+D:\Visual Basic\Calculator\Calculator\bin\Debug\Calculator.pdb
+D:\Visual Basic\Calculator\Calculator\bin\Debug\Calculator.xml
+D:\Visual Basic\Calculator\Calculator\obj\x86\Debug\Calculator.Form1.resources
+D:\Visual Basic\Calculator\Calculator\obj\x86\Debug\Calculator.Resources.resources
+D:\Visual Basic\Calculator\Calculator\obj\x86\Debug\Calculator.vbproj.GenerateResource.Cache
+D:\Visual Basic\Calculator\Calculator\obj\x86\Debug\Calculator.exe
+D:\Visual Basic\Calculator\Calculator\obj\x86\Debug\Calculator.xml
+D:\Visual Basic\Calculator\Calculator\obj\x86\Debug\Calculator.pdb

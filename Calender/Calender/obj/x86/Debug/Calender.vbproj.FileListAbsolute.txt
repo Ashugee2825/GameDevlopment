@@ -1,0 +1,9 @@
+D:\Visual Basic\Calender\Calender\bin\Debug\Calender.exe
+D:\Visual Basic\Calender\Calender\bin\Debug\Calender.pdb
+D:\Visual Basic\Calender\Calender\bin\Debug\Calender.xml
+D:\Visual Basic\Calender\Calender\obj\x86\Debug\Calender.Form1.resources
+D:\Visual Basic\Calender\Calender\obj\x86\Debug\Calender.Resources.resources
+D:\Visual Basic\Calender\Calender\obj\x86\Debug\Calender.vbproj.GenerateResource.Cache
+D:\Visual Basic\Calender\Calender\obj\x86\Debug\Calender.exe
+D:\Visual Basic\Calender\Calender\obj\x86\Debug\Calender.xml
+D:\Visual Basic\Calender\Calender\obj\x86\Debug\Calender.pdb

@@ -1,0 +1,11 @@
+D:\Visual Basic\Calculator\Calculator\bin\Release\Calculator.exe
+D:\Visual Basic\Calculator\Calculator\bin\Release\Calculator.pdb
+D:\Visual Basic\Calculator\Calculator\bin\Release\Calculator.xml
+D:\Visual Basic\Calculator\Calculator\obj\x86\Release\Calculator.vbproj.AssemblyReference.cache
+D:\Visual Basic\Calculator\Calculator\obj\x86\Release\Calculator.Form1.resources
+D:\Visual Basic\Calculator\Calculator\obj\x86\Release\Calculator.Resources.resources
+D:\Visual Basic\Calculator\Calculator\obj\x86\Release\Calculator.vbproj.GenerateResource.cache
+D:\Visual Basic\Calculator\Calculator\obj\x86\Release\Calculator.vbproj.CoreCompileInputs.cache
+D:\Visual Basic\Calculator\Calculator\obj\x86\Release\Calculator.exe
+D:\Visual Basic\Calculator\Calculator\obj\x86\Release\Calculator.xml
+D:\Visual Basic\Calculator\Calculator\obj\x86\Release\Calculator.pdb
